@@ -1,508 +1,121 @@
-ibrary
-/
-Lakshpri_Profile_README.md
-
-
-<div align="center">
-
-👋 Hey, I'm Lakshmi Priya
-☕ Java Full Stack Developer | 🤖 LLM & Agentic AI Builder | 🚀 Software Engineer
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Building+with+Java+%7C+Spring+Boot+%7C+AI;Exploring+LLMs+%7C+RAG+%7C+Agentic+AI;Turning+Ideas+into+Real+Projects;Learning+%7C+Building+%7C+Improving;Code+Today.+Build+Tomorrow.+%F0%9F%9A%80" />
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=Lakshpri&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" /> <img src="https://img.shields.io/github/followers/Lakshpri?label=FOLLOWERS&style=for-the-badge&color=blue" /> <img src="https://img.shields.io/github/stars/Lakshpri?label=TOTAL%20STARS&style=for-the-badge&color=yellow" />
-
-</div>
-
+<div align="center"> <!-- Animated typing banner --> <a href="https://github.com/Lakshpri"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Hi+there%2C+I'm+Lakshpri+%F0%9F%91%8B;Java+Full+Stack+Developer+%E2%98%95;LLM+%26+Agentic+AI+Engineer+%F0%9F%A4%96;Building+intelligent%2C+scalable+systems+%F0%9F%9A%80" alt="Typing SVG" /> </a> <br/> <img src="https://komarev.com/ghpvc/?username=Lakshpri&label=Profile%20Views&color=2F81F7&style=flat" alt="Profile Views" /> <img src="https://img.shields.io/github/followers/Lakshpri?label=Followers&style=flat&color=2F81F7" alt="Followers" /> </div> <br/>
 🧑‍💻 About Me
-I'm Lakshmi Priya — a developer who loves building things that actually work.
+java
+public class Lakshpri implements Developer {
+    private String role      = "Java Full Stack Developer";
+    private String[] focus   = {"LLMs", "Agentic AI", "Scalable Backend Systems"};
+    private String motto     = "Ship clean code, think in systems, build things that reason.";
 
-☕ Java & Spring Boot
-🌐 Full Stack Development
-🤖 LLM Applications
-🧠 RAG Systems
-⚡ Agentic AI
-🗄️ Databases & APIs
-🚀 Backend Engineering
-📚 Continuous Learning
-I enjoy moving from an idea → architecture → code → working product.
+    @Override
+    public void code() {
+        while (!Objects.equals(problem, "solved")) {
+            learn();
+            build();
+            iterate();
+        }
+    }
+}
+🎓 Java Full Stack Developer — Spring Boot, REST APIs, microservices & modern frontend tooling
+🤖 Exploring LLMs & Agentic AI — building autonomous agents, RAG pipelines, and tool-augmented systems
+🌱 Currently deepening my skills in AI architecture, orchestration frameworks, and prompt engineering
+💬 Ask me about Java, Spring Boot, system design, or LLM-powered application architecture
+⚡ Fun fact: I enjoy turning complex backend logic into clean, maintainable systems
+<br/>
+🤖 LLM & Agentic AI — What I'm Building
 
-My development journey is centered around:
+I'm bridging traditional full-stack engineering with the emerging world of AI agents and LLM-powered applications. My focus areas include:
 
-Java → OOP → SQL → Backend → Full Stack → Spring Boot → APIs → AI → LLMs → RAG → Agentic AI
+Area	Description
+🧠 Agentic Workflows	Designing multi-step, tool-using agents that plan, act, and self-correct
+🔗 RAG Pipelines	Retrieval-Augmented Generation for grounded, context-aware LLM responses
+🛠️ Tool / Function Calling	Connecting LLMs to APIs, databases, and external systems
+📦 Vector Search	Embeddings-based semantic search for knowledge retrieval
+☕ AI + Java Backend	Integrating LLM capabilities into robust, production-grade Java/Spring services
+User Request → Agent Planner → Tool Selection → Execution → Reflection → Response
+                    │                │
+              (LLM reasoning)   (API / DB / Search)
+<br/>
+🚀 Featured Projects
 
-I don't just want to learn technologies. I want to understand them, build with them, break them, fix them, and turn them into useful products.
+Replace the placeholders below with your actual repos — pin them on your profile for best results.
 
-🚀 My Developer Mission
+<div align="center"> <a href="https://github.com/Lakshpri/REPO_NAME_1"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshpri&repo=REPO_NAME_1&theme=default&hide_border=true" /> </a> <a href="https://github.com/Lakshpri/REPO_NAME_2"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshpri&repo=REPO_NAME_2&theme=default&hide_border=true" /> </a> <a href="https://github.com/Lakshpri/REPO_NAME_3"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshpri&repo=REPO_NAME_3&theme=default&hide_border=true" /> </a> <a href="https://github.com/Lakshpri/REPO_NAME_4"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshpri&repo=REPO_NAME_4&theme=default&hide_border=true" /> </a> </div> <br/>
+🛠️ Tech Stack
+
+Languages
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+
+Backend & Frameworks
+
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" /> <img src="https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/Microservices-000000?style=for-the-badge&logo=kubernetes&logoColor=white" />
+
+Frontend
+
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+
+AI / LLM / Agentic
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/Anthropic%20Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" /> <img src="https://img.shields.io/badge/Vector%20DB-FF6F00?style=for-the-badge&logo=databricks&logoColor=white" /> <img src="https://img.shields.io/badge/RAG-4B8BBE?style=for-the-badge&logo=databricks&logoColor=white" />
+
+Databases
+
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+
+Tools & Platforms
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" /> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" /> <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" /> <br/>
+📊 GitHub Stats
+<div align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Lakshpri&show_icons=true&theme=default&hide_border=true&count_private=true" alt="Lakshpri's GitHub stats" height="165"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakshpri&layout=compact&theme=default&hide_border=true" alt="Top Languages" height="165"/> </div> <div align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lakshpri&theme=default&hide_border=true" alt="GitHub Streak" /> </div> <br/>
+🐍 Contribution Snake
+<div align="center"> <img src="https://raw.githubusercontent.com/Lakshpri/Lakshpri/output/github-contribution-grid-snake.svg" alt="Snake animation" /> </div>
+
+ℹ️ The snake animation needs a one-time GitHub Actions workflow to generate. Add .github/workflows/snake.yml in this repo:
+
+yaml
+name: Generate Snake
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: Lakshpri
+          outputs: dist/github-contribution-grid-snake.svg
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+<br/>
+🎯 Current Focus
+🔭 Building end-to-end AI-powered Java applications that combine Spring Boot backends with LLM reasoning layers
+🧩 Designing agentic workflows — planner/executor patterns, tool calling, and multi-agent orchestration
+📚 Sharpening system design, clean architecture, and API design skills
+🤝 Open to collaborating on full-stack + AI/agent side projects
+<br/>
+🏆 Achievements
+<div align="center"> <img src="https://github-profile-trophy.vercel.app/?username=Lakshpri&theme=flat&no-frame=true&row=1&column=7&margin-w=8" alt="Trophies" /> </div> <br/>
+📈 Developer Journey
+text
+2023 ─── Started Java & backend fundamentals
+2024 ─── Full Stack development — Spring Boot, REST APIs, React
+2025 ─── Deep-diving into LLMs, prompt engineering & RAG systems
+2026 ─── Building agentic AI systems on top of full-stack foundations
+Next ─── Shipping production-grade AI-native applications
+<br/>
+🌐 Connect With Me
 <div align="center">
 
-💡 BUILD
-Create real-world applications instead of only tutorial projects.
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://YOUR-PORTFOLIO-LINK"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a> <a href="https://twitter.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
 
-🧠 LEARN
-Understand the fundamentals behind the technology.
+</div> <br/> <div align="center">
 
-🤖 EXPERIMENT
-Explore LLMs, RAG, AI agents and intelligent automation.
+⭐️ If you find my work interesting, consider following along — more AI-powered projects coming soon!
 
-🔥 CONSISTENCY
-Keep showing up, coding, learning and improving.
-
-🌍 IMPACT
-Build software that solves actual problems.
-
-</div>
-
-☕ JAVA FULL STACK DEVELOPMENT
-My core software engineering path is centered around the Java ecosystem.
-
-                    JAVA
-                      │
-          ┌───────────┴───────────┐
-          │                       │
-       BACKEND                 FRONTEND
-          │                       │
-   Spring Boot                HTML / CSS
-          │                    JavaScript
-   REST APIs                    React
-          │                       │
-     Spring Data                 UI
-          │
-      Hibernate
-          │
-      Databases
-          │
-   MySQL / SQL
-          │
-      Security
-          │
-       JWT/OAuth
-          │
-       Testing
-          │
-      Deployment
-🔧 Backend
-Java
-
-Object-Oriented Programming
-
-Collections
-
-Exception Handling
-
-Multithreading
-
-JDBC
-
-SQL
-
-REST APIs
-
-Spring
-
-Spring Boot
-
-Spring Data JPA
-
-Hibernate
-
-Maven
-
-JUnit
-
-🎨 Frontend
-HTML5
-
-CSS3
-
-JavaScript
-
-React
-
-Next.js
-
-Tailwind CSS
-
-Responsive UI
-
-REST API Integration
-
-🗄️ Data
-MySQL
-
-PostgreSQL
-
-SQL
-
-Prisma
-
-NeonDB
-
-Database Design
-
-CRUD Operations
-
-Query Optimization
-
-🤖 LLM & AGENTIC AI
-I'm particularly interested in the intersection of:
-
-              ┌────────────────────┐
-              │       USER         │
-              └─────────┬──────────┘
-                        ↓
-              ┌────────────────────┐
-              │   AI APPLICATION   │
-              └─────────┬──────────┘
-                        ↓
-              ┌────────────────────┐
-              │       LLM          │
-              │ GPT / Gemini / etc │
-              └─────────┬──────────┘
-                        ↓
-          ┌─────────────┴─────────────┐
-          ↓                           ↓
-      RAG SYSTEM                 AI AGENT
-          ↓                           ↓
-   Retrieve Knowledge          Reason + Plan
-          ↓                           ↓
-      Context                  Tool Calling
-          ↓                           ↓
-      LLM Response             Execute Actions
-                                      ↓
-                                  Result
-🧠 Areas I'm Exploring
-Large Language Models
-
-Prompt Engineering
-
-LLM Applications
-
-Retrieval-Augmented Generation
-
-Embeddings
-
-Vector Databases
-
-Semantic Search
-
-AI Agents
-
-Agentic Workflows
-
-Tool Calling
-
-AI Automation
-
-Multi-step Reasoning
-
-AI-powered Applications
-
-🧠 WHAT IS RAG?
-Retrieval-Augmented Generation
-Instead of asking an LLM to answer using only what it already knows:
-
-User Question
-      ↓
-Retrieve Relevant Knowledge
-      ↓
-Add Context
-      ↓
-LLM
-      ↓
-Grounded Response
-This can make AI applications more useful when working with private documents, databases, company knowledge or specialized information.
-
-⚡ WHAT IS AGENTIC AI?
-Traditional AI:
-
-Question
-   ↓
-LLM
-   ↓
-Answer
-Agentic AI:
-
-                    USER
-                      ↓
-                   AGENT
-                      ↓
-              ┌───────┴───────┐
-              ↓               ↓
-           REASON           PLAN
-              ↓               ↓
-           TOOLS           MEMORY
-              └───────┬───────┘
-                      ↓
-                  EXECUTION
-                      ↓
-                   RESULT
-                      ↓
-                   USER
-My goal is to move beyond:
-
-"AI that generates text"
-
-toward:
-
-"AI systems that can reason, use tools, retrieve information and complete useful tasks."
-
-🚀 FEATURED PROJECTS
-☕ Spring Boot Employee Management API
-springboot-employee-api
-A backend REST API built around employee management.
-
-Focus: Java • Spring Boot • REST API • CRUD • Backend Architecture • Database • API Design
-
-What it demonstrates
-
-RESTful API development
-
-Backend architecture
-
-CRUD operations
-
-Java + Spring Boot
-
-API testing
-
-Database integration
-
-🚗 Java Car Rental Application
-java-car-rental-app
-A Java-based application designed around a real-world vehicle rental workflow.
-
-Focus: Java • OOP • Business Logic • Classes & Objects • Collections • Application Design
-
-What it demonstrates
-
-Object-oriented design
-
-Real-world business logic
-
-Encapsulation
-
-Classes & objects
-
-User workflows
-
-Java problem solving
-
-🤖 AI Career Path Recommender
-AI-career-path-recommender
-An AI-powered application focused on helping users explore career paths based on their skills and interests.
-
-User Profile
-     ↓
-Skills / Interests
-     ↓
-AI Processing
-     ↓
-Career Analysis
-     ↓
-Recommended Paths
-Focus: Python • AI • Recommendation Systems • User Input Processing
-
-⚡ FlashAI
-flashai
-An AI-focused project exploring intelligent information processing and automation.
-
-Focus: Python • AI • Automation • LLM experimentation • Application Development
-
-💰 FinanceFlow
-FinanceFlow
-A finance-oriented web application focused on managing financial information through a simple interface.
-
-Focus: HTML • Frontend Development • UI • Financial Data • Web Application
-
-🎬 Film Rental
-film_rental
-A movie/film rental application demonstrating application logic and data management.
-
-Focus: Java • OOP • Data Management • Application Logic
-
-🧩 MY AI APPLICATION ARCHITECTURE
-One architecture I'm interested in building:
-
-                         👤 USER
-                            │
-                            ↓
-                    ┌──────────────┐
-                    │   FRONTEND   │
-                    │ React/Next   │
-                    └──────┬───────┘
-                           │
-                           ↓
-                    ┌──────────────┐
-                    │   REST API   │
-                    └──────┬───────┘
-                           │
-              ┌────────────┼────────────┐
-              ↓            ↓            ↓
-          BUSINESS       AI LAYER     DATABASE
-           LOGIC            │             │
-                            ↓             ↓
-                          LLM          PostgreSQL
-                            │          / MySQL
-                     ┌──────┴──────┐
-                     ↓             ↓
-                    RAG          AGENTS
-                     ↓             ↓
-                 Retrieval     Tool Calling
-                     │             │
-                     └──────┬──────┘
-                            ↓
-                       AI RESPONSE
-🛠️ TECHNOLOGY STACK
-☕ Programming
-<p align="center"> <img src="https://skillicons.dev/icons?i=java,python,cpp,c,js,html,css" /> </p>
-
-🚀 Backend
-<p align="center"> <img src="https://skillicons.dev/icons?i=spring,nodejs,maven" /> </p>
-
-🎨 Frontend
-<p align="center"> <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" /> </p>
-
-🗄️ Databases
-<p align="center"> <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" /> </p>
-
-🤖 AI / LLM
-LLMs
-RAG
-Embeddings
-Vector Search
-Prompt Engineering
-AI Agents
-Tool Calling
-Agentic Workflows
-AI Automation
-🔧 Tools
-<p align="center"> <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel" /> </p>
-
-📚 CURRENTLY LEARNING
-☕ Advanced Java
-🌱 Spring Boot
-🔐 Spring Security
-🌐 REST API Architecture
-🗄️ Database Design
-🧪 Testing
-🤖 LLM Engineering
-🔎 RAG
-⚡ Agentic AI
-🧠 AI Agents
-🔧 Tool Calling
-🚀 AI Automation
-📦 Docker
-☁️ Cloud
-🎯 CURRENT FOCUS
-<div align="center">
-
-☕ Becoming stronger in Java Backend Engineering
-🤖 Building practical LLM applications
-⚡ Exploring Agentic AI systems
-🧠 Improving problem-solving & DSA
-🚀 Building projects consistently
-</div>
-
-📈 MY DEVELOPER JOURNEY
-Programming Fundamentals
-          ↓
-       C / C++
-          ↓
-        Python
-          ↓
-         Java
-          ↓
-        OOP
-          ↓
-         SQL
-          ↓
-        JDBC
-          ↓
-     Web Development
-          ↓
-      REST APIs
-          ↓
-    Spring / Spring Boot
-          ↓
-     Full Stack Apps
-          ↓
-    AI Applications
-          ↓
-         LLMs
-          ↓
-         RAG
-          ↓
-     Agentic AI
-          ↓
-   Intelligent Systems 🚀
-🔥 CONSISTENCY IS THE REAL SUPERPOWER
-I believe software engineering isn't built in one day.
-
-It's built through:
-
-          LEARN
-            ↓
-          BUILD
-            ↓
-          FAIL
-            ↓
-          DEBUG
-            ↓
-          LEARN
-            ↓
-          BUILD
-            ↓
-         REPEAT 🔁
-🟢 GitHub Activity
-<p align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lakshpri&theme=tokyonight&hide_border=true" /> </p>
-
-🐍 MY CONTRIBUTION SNAKE
-<p align="center"> <img src="https://raw.githubusercontent.com/Lakshpri/Lakshpri/output/github-contribution-grid-snake-dark.svg" /> </p>
-
-Every square represents another day of showing up. 🐍🔥
-
-📊 GITHUB ANALYTICS
-<p align="center"> <img height="180" src="https://github-readme-stats.vercel.app/api?username=Lakshpri&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" /> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakshpri&layout=compact&theme=tokyonight&hide_border=true" /> </p>
-
-🏆 GITHUB TROPHIES
-<p align="center"> <img src="https://github-profile-trophy.vercel.app/?username=Lakshpri&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" /> </p>
-
-💻 CODE. BUILD. LEARN. REPEAT.
-<div align="center">
-
-╔══════════════════════════════════════════════╗
-║                                              ║
-║       "Consistency beats motivation."        ║
-║                                              ║
-║              KEEP BUILDING 🚀                ║
-║                                              ║
-╚══════════════════════════════════════════════╝
-</div>
-
-🌱 WHAT I BELIEVE
-Technology changes. Fundamentals stay.
-
-AI won't replace developers who know how to build — it will amplify them.
-
-The best way to learn software engineering is to build software.
-
-Small commits become big projects.
-
-Every bug is another lesson.
-
-🤝 LET'S CONNECT
-<div align="center">
-
-<a href="https://github.com/Lakshpri"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /> </a>
-
-<a href="https://www.linkedin.com/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> </a>
-
-</div>
-
-<div align="center">
-
-⭐ If you find something interesting in my repositories, consider giving it a star!
-💙 Thanks for visiting my profile!
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2F81F7&height=100&section=footer" /> </div>
