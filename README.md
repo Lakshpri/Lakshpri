@@ -1,4 +1,4 @@
-<h1 align="center">Hi <img src="https://media.giphy.com/media/ICOgUNjpvO0PC/giphy.gif" width="30px">, I'm Lakshmi Priya G</h1>
+<h1 align="center">Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">, I'm Lakshmi Priya G</h1>
 <p align="center">
   <a href="https://github.com/Lakshpri"><img src="https://readme-typing-svg.herokuapp.com?lines=Java+Full+Stack+Developer;Gen+AI+Developer;RAG+%26+LLM+Enthusiast;AI-Powered+Workflow+Builder&center=true&width=500&height=50&color=D6336C"></a>
 </p>
@@ -24,8 +24,10 @@
         training.
       </p>
     </td>
-    <td style="vertical-align: top;">
-      <img src="https://media.giphy.com/media/uPXi9tUW8HxLdWQVCX/giphy.gif" width="280" alt="Hello Kitty">
+    <td style="vertical-align: top;" align="center">
+      <!-- 🎀 Swap this for your own Hello Kitty GIF: go to giphy.com, search "hello kitty",
+           right-click your favorite → Copy Image Address → paste the link below. -->
+      <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="200" alt="placeholder — replace with your Hello Kitty gif link">
     </td>
   </tr>
 </table>
@@ -45,7 +47,7 @@
 
 <details open>
 <summary>
-  <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"> <b>Technology Stack</b>
+  🧰 <b>Technology Stack</b>
 </summary>
 <br>
 
@@ -98,15 +100,15 @@
 
 <details open>
 <summary>
- <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="30px" alt="Git"/>&nbsp;<b>GitHub Analytics</b>
+ 📊 <b>GitHub Analytics</b>
 </summary>
 <br>
 <div align="center">
   <a href="https://github.com/Lakshpri">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Lakshpri&show_icons=true&hide_border=true&theme=dark&title_color=D6336C&icon_color=D6336C&text_color=FFFFFF&bg_color=000000&count_private=true&include_all_commits=true&cache_seconds=1800"/>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Lakshpri&show_icons=true&hide_border=true&theme=dark&title_color=D6336C&icon_color=D6336C&text_color=FFFFFF&bg_color=000000&count_private=true&include_all_commits=true"/>
   </a>
   <a href="https://github.com/Lakshpri">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakshpri&text_color=FFFFFF&bg_color=000000&theme=dark&title_color=D6336C&langs_count=8&layout=compact&hide_border=true&cache_seconds=1800"/>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Lakshpri&text_color=FFFFFF&bg_color=000000&theme=dark&title_color=D6336C&langs_count=8&layout=compact&hide_border=true"/>
   </a>
 </div>
 <br>
@@ -118,7 +120,7 @@
 <br>
 <div align="center">
   <a href="https://github.com/Lakshpri">
-    <img src="https://github-profile-trophy.vercel.app/?username=Lakshpri&theme=darkhub&no-frame=true"/>
+    <img src="https://github-profile-trophy.vercel.app/?username=Lakshpri&theme=darkhub&no-frame=true&margin-w=8"/>
   </a>
 </div>
 </details>
@@ -128,7 +130,7 @@
 <!-- FOOTER -->
 
 <div align="center">
-  <h3><img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExODhhNTY0MmQwMDNmNDQ0MWYwNGYwODI3ZDNkODU1MGM5OWFkYTQxYSZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/jnhXd7KT8UTk5WIgiV/giphy.gif" width="30px"> Connect With Me</h3>
+  <h3>💌 Connect With Me</h3>
 </div>
 
 <div align="center">
